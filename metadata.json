@@ -1,0 +1,6 @@
+{
+  "name": "River Bank Primary School — Nimule, South Sudan",
+  "description": "Modern responsive website for River Bank Primary School in Nimule, South Sudan, featuring a dynamic events and announcements ticker, academic pathways, campus news, and admissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
